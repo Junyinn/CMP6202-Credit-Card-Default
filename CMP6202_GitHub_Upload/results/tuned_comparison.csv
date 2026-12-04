@@ -1,5 +1,0 @@
-model,engineered,baseline_ap,tuned_ap,parameters
-Forest,True,0.5302412764254252,0.5635347973186727,"{'model__max_depth': 12, 'model__min_samples_leaf': 20}"
-Boosting,True,0.5615070354936627,0.5619142573077829,"{'model__max_depth': 3, 'model__n_estimators': 60}"
-Logistic,True,0.5436633028879656,0.5450300097773116,"{'model__C': 0.1, 'model__class_weight': None}"
-Tree,True,0.30193552641744137,0.5393220308450397,"{'model__max_depth': 6, 'model__min_samples_leaf': 50}"
