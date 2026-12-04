@@ -4,7 +4,7 @@ Comparative study of supervised machine learning methods for predicting next-mon
 
 ## Repository contents
 - `CMP6202_Credit_Card_Default.ipynb`: executed Google Colab notebook, including model training, evaluation and saved outputs.
-- `data/README.md`: dataset source, attribution and retrieval instructions.
+- `data/README.md`: dataset source and retrieval instructions.
 - `figures/`: exported plots.
 - `results/`: exported CSV tables.
 - `requirements.txt`: Python dependencies (scikit-learn version recorded in the run; other versions were not recorded).
