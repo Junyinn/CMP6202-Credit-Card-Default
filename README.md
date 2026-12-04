@@ -24,5 +24,3 @@ Stratified group-aware partitions, five-fold cross-validation, preprocessing pip
 ## Results and limitations
 The saved run selected a tuned Random Forest using cross-validated average precision. The original holdout was inspected during an earlier experiment; it is not fresh external validation. Identical financial predictor vectors can occur across partitions. Results should not be interpreted as evidence of suitability for modern lending decisions. See the notebook and `results/` for the numerical evidence.
 
-## Attribution
-The notebook was developed with assistance from OpenAI ChatGPT. The student must review, verify and explain the implementation and disclose the actual extent of AI assistance in the coursework report.
